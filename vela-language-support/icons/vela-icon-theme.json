@@ -1,0 +1,10 @@
+{
+  "iconDefinitions": {
+    "vela": {
+      "iconPath": "./vela-exact.svg"
+    }
+  },
+  "fileExtensions": {
+    "vela": "vela"
+  }
+}
