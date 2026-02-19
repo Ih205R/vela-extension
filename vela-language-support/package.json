@@ -1,7 +1,7 @@
 {
   "name": "vela-language-support",
-  "displayName": "Vela Language Support",
-  "description": "Language support for Vela programming language including file icons and syntax highlighting",
+  "displayName": "Vela Programming Language",
+  "description": "Complete language support for Vela programming language with syntax highlighting, file icons, and IntelliSense",
   "version": "0.0.1",
   "publisher": "Ihor-romanenko",
   "icon": "icons/vela-128.png",
