@@ -7,12 +7,12 @@
   "icon": "icons/vela-128.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Ih205R/vela-language-support.git"
+    "url": "https://github.com/Ih205R/vela-extension.git"
   },
   "bugs": {
-    "url": "https://github.com/Ih205R/vela-language-support/issues"
+    "url": "https://github.com/Ih205R/vela-extension/issues"
   },
-  "homepage": "https://github.com/Ih205R/vela-language-support#readme",
+  "homepage": "https://github.com/Ih205R/vela-extension#readme",
   "keywords": [
     "vela",
     "language",
