@@ -3,7 +3,25 @@
   "displayName": "Vela Language Support",
   "description": "Language support for Vela programming language including file icons and syntax highlighting",
   "version": "0.0.1",
-  "publisher": "vela-publisher",
+  "publisher": "Ihor-romanenko",
+  "icon": "icons/vela-128.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ih205R/vela-language-support.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ih205R/vela-language-support/issues"
+  },
+  "homepage": "https://github.com/Ih205R/vela-language-support#readme",
+  "keywords": [
+    "vela",
+    "language",
+    "syntax",
+    "highlighting",
+    "icons",
+    "vela-language",
+    "file-icons"
+  ],
   "engines": {
     "vscode": "^1.80.0"
   },
